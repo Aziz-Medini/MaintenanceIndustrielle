@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Signaler une panne"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <Spinner android:id="@+id/spinnerMachine"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp" />
+
+            <EditText android:id="@+id/editTitre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Titre de la panne"
+                android:layout_marginBottom="8dp" />
+
+            <EditText android:id="@+id/editDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Description"
+                android:minLines="3"
+                android:gravity="top"
+                android:layout_marginBottom="8dp" />
+
+            <Spinner android:id="@+id/spinnerGravite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp" />
+
+            <EditText android:id="@+id/editSignalePar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Signalé par"
+                android:layout_marginBottom="16dp" />
+
+            <Button android:id="@+id/btnEnvoyer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Envoyer le signalement" />
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/include_retour_menu" />
+</LinearLayout>

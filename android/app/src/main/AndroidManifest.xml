@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="Maintenance Industrielle"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar">
+
+        <activity android:name=".ui.MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.MachineListActivity" />
+        <activity android:name=".ui.PannesOuvertesActivity" />
+        <activity android:name=".ui.SignalementPanneActivity" />
+        <activity android:name=".ui.PlanningActivity" />
+        <activity android:name=".ui.HistoriqueActivity" />
+        <activity android:name=".ui.TechniciensAssignesActivity" />
+    </application>
+</manifest>
